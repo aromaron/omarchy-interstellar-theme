@@ -18,7 +18,7 @@ All four are 4K. The first opens with an eight-second intro that ends on the sti
 1. A golden black hole
 2. Space shuttle Endeavour against Earth's horizon
 3. The International Space Station
-4. An astronaut floating free over Earth
+4. An astronaut in a spacecraft corridor (AI-made)
 
 Image credits are in [CREDITS.md](CREDITS.md).
 
