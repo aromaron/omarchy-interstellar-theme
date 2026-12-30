@@ -1,5 +1,7 @@
 # Interstellar
 
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/interstellar)
+
 A blue-black [Omarchy](https://omarchy.org) theme with cream text and a gold accent, inspired by
 the film *Interstellar*. It is an unofficial fan theme and uses nothing from the film.
 
